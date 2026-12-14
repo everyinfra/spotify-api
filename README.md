@@ -1,10 +1,14 @@
 # Spotify API
 
+> **This repo has moved to [video-music-scraper-api/spotify](https://github.com/everyinfra/video-music-scraper-api/tree/main/spotify).** It is archived and no longer updated.
+>
+> **已并入 [video-music-scraper-api/spotify](https://github.com/everyinfra/video-music-scraper-api/tree/main/spotify)**，这个仓不再更新。
+
 [English](#english) · [中文](#中文)
 
 ## English
 
-This repo reads public Spotify data with Python or curl. You can search tracks, artists, albums and playlists by keyword, and read a track, an album and an artist's profile. You need one EveryInfra API key. You do not need a Spotify account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 4 capabilities cost $1.39 per 1,000 calls (about $0.0014 per call). Failed calls and empty results are not charged. The EveryInfra Spotify API has 7 capabilities, all listed on the platform page: <https://everyinfra.com/en/spotify-api?utm_source=github&utm_medium=example_repo&utm_campaign=spotify-api&utm_content=en_intro>
+This repo reads public Spotify data with Python or curl. You can search tracks, artists, albums and playlists by keyword, and read a track, an album and an artist's profile. You need one EveryInfra API key. You do not need a Spotify account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 4 capabilities cost $1.39 per 1,000 calls (about $0.0014 per call). Failed calls are not charged. The EveryInfra Spotify API has 7 capabilities, all listed on the platform page: <https://everyinfra.com/en/spotify-api?utm_source=github&utm_medium=example_repo&utm_campaign=spotify-api&utm_content=en_intro>
 
 ### Quick start
 
@@ -72,8 +76,7 @@ Custom connectors in Claude on the web and desktop, and ChatGPT, accept only a U
 | `album` | $1.39 |
 | `artist` | $1.39 |
 
-- Billing is per call, about $0.0014 each. Failed calls, empty results, parameter errors, and authentication failures are not charged.
-- A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=spotify-api&utm_content=en_pricing>
+- Billing is per call, about $0.0014 each. Failed calls, parameter errors, and authentication failures are not charged.
 - Prices for the other 3 Spotify capabilities are on the platform page: <https://everyinfra.com/en/spotify-api?utm_source=github&utm_medium=example_repo&utm_campaign=spotify-api&utm_content=en_pricing>
 
 ### Fields
@@ -170,7 +173,7 @@ No. Send the `Authorization: Bearer` header with your API key. The request body 
 
 **How much does it cost? Are failed calls charged? Is there a free allowance?**
 
-Billing is per call, from $1.39 per 1,000 calls. Failed calls, empty results, parameter errors, and authentication failures are not charged. A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=spotify-api&utm_content=en_faq>
+Billing is per call, from $1.39 per 1,000 calls. Failed calls, parameter errors, and authentication failures are not charged.
 
 **Can I connect the Spotify API to Claude or Cursor?**
 
@@ -207,7 +210,7 @@ Before release, we ran the 4 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读 Spotify 公开数据：按关键词搜歌曲、艺人、专辑和歌单，读单曲、专辑和艺人资料。只需一把 EveryInfra API Key，不用 Spotify 账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 4 个能力每千次 $1.39（每次约 $0.0014），失败和空结果不收费。Spotify 共 7 个能力：<https://everyinfra.com/spotify-api?utm_source=github&utm_medium=example_repo&utm_campaign=spotify-api&utm_content=zh_intro>
+本仓库用 Python 或 curl 读 Spotify 公开数据：按关键词搜歌曲、艺人、专辑和歌单，读单曲、专辑和艺人资料。只需一把 EveryInfra API Key，不用 Spotify 账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 4 个能力每千次 $1.39（每次约 $0.0014），失败不收费。Spotify 共 7 个能力：<https://everyinfra.com/spotify-api?utm_source=github&utm_medium=example_repo&utm_campaign=spotify-api&utm_content=zh_intro>
 
 ### 快速开始
 
@@ -275,8 +278,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 | 专辑 | `album` | $1.39 |
 | 艺人或创作者资料 | `artist` | $1.39 |
 
-- 按调用次数计费，每次约 $0.0014；失败、空结果、参数错误和鉴权失败都不收费。
-- 新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=spotify-api&utm_content=zh_pricing>
+- 按调用次数计费，每次约 $0.0014；失败、参数错误和鉴权失败都不收费。
 - Spotify 其他 3 个能力的单价见平台页 <https://everyinfra.com/spotify-api?utm_source=github&utm_medium=example_repo&utm_campaign=spotify-api&utm_content=zh_pricing>
 
 ### 返回字段
@@ -373,7 +375,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 
 **怎么收费？失败了收不收钱？有免费额度吗？**
 
-按调用次数计费，每千次 $1.39 起。失败、空结果、参数错误和鉴权失败都不收费。新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见定价页 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=spotify-api&utm_content=zh_faq>
+按调用次数计费，每千次 $1.39 起。失败、参数错误和鉴权失败都不收费。
 
 **能把 Spotify 接口接进 Claude、Cursor 吗？**
 
